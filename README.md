@@ -103,21 +103,21 @@ For the full workflows, see [evaluation](docs/reproduction.md#evaluation),
 
 ## Citation
 
-```@inproceedings{10.1145/3829340.3842266,
-author = {Zheng, Yidan and Souza, Matheus and Kang, Kaizhang and Fu, Qiang and Amata, Hadi and Heidrich, Wolfgang},
-title = {Low Latency Gaze Tracking via Latent Optical Sensing},
-year = {2026},
-isbn = {9798400728426},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-url = {https://doi.org/10.1145/3829340.3842266},
-doi = {10.1145/3829340.3842266},
-booktitle = {Proceedings of the SIGGRAPH Asia 2026 Conference Papers},
-articleno = {104},
-numpages = {12},
-keywords = {Gaze tracking, Computational imaging, Optical encoding, Coded sensing, Real-time systems, Human–computer interaction},
-location = {Kuala Lumpur, Malaysia},
-series = {SA Conference Papers '26}
+```bibtex
+@inproceedings{zheng2026lowlatency,
+  author    = {Zheng, Yidan and Souza, Matheus and Kang, Kaizhang and Fu, Qiang and Amata, Hadi and Heidrich, Wolfgang},
+  title     = {Low Latency Gaze Tracking via Latent Optical Sensing},
+  booktitle = {Proceedings of the SIGGRAPH Asia 2026 Conference Papers},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  isbn      = {9798400728426},
+  doi       = {10.1145/3829340.3842266},
+  url       = {https://doi.org/10.1145/3829340.3842266},
+  articleno = {104},
+  numpages  = {12},
+  location  = {Kuala Lumpur, Malaysia},
+  series    = {SA Conference Papers '26}
 }
 ```
 
